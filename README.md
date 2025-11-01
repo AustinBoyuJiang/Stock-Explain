@@ -1,4 +1,4 @@
-# Real Time Market Copilot
+# Stock Explain
 
 An AI-powered stock analysis platform that provides real-time market intelligence, sentiment analysis, and trend insights.
 
